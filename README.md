@@ -14,7 +14,7 @@ This repository holds a **blank copy**. It has no one's logs, notes or casebook 
 ## What you need
 
 - A Claude account on claude.ai. Logging and the Claude features run inside an artifact, so the page won't work if you open the file straight from your computer.
-- Optional: your own copies of the casebook PDFs the tracker names (Compiled Case Book, Ross 2026, Wharton 2023-24, Duke Fuqua 2024-25, Kellogg 2024). Without them you can still log cases and use the dashboard. With them you can open a case's slides and exhibits from inside the tracker.
+- Optional: your own copies of the casebook PDFs the tracker names (Compiled Case Book, Columbia 2025-26, Ross 2026, Wharton 2023-24, Duke Fuqua 2024-25, Kellogg 2024). Without them you can still log cases and use the dashboard. With them you can open a case's slides and exhibits from inside the tracker.
 
 ## Set it up
 
